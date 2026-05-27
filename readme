@@ -1,1 +1,138 @@
-readme
+# Savouinos — Boutique e-commerce de savons naturels
+
+> Site e-commerce PHP dédié à la vente de savons artisanaux et biologiques. Catalogue produits, panier, gestion des commandes et espace d'administration — sans framework, en PHP pur.
+
+---
+
+## Présentation
+
+Savouinos est une boutique en ligne spécialisée dans la vente de savons naturels et artisanaux. Le projet propose une expérience d'achat complète côté client (navigation, panier, commande) ainsi qu'un espace d'administration pour gérer les produits et les commandes. L'application est développée en PHP natif avec MySQL, sans framework.
+
+---
+
+## Fonctionnalités
+
+### Côté client
+- Page d'accueil avec présentation de la marque et mise en avant des produits
+- Catalogue produits avec recherche intégrée
+- Fiche produit détaillée
+- Panier avec gestion des quantités (vérification du stock en temps réel) et suppression
+- Passation de commande avec confirmation
+- Historique des commandes par utilisateur
+- Inscription et connexion
+- Modification du profil utilisateur
+- Page de contact
+- Page d'information sur les produits
+- Page 404 personnalisée
+
+### Côté administrateur
+- Accès restreint par rôle (session PHP)
+- Gestion des produits : création, modification, suppression
+- Gestion des commandes
+
+### Technique
+- Routeur PHP maison basé sur le paramètre `?page=`
+- Sessions PHP pour l'authentification et le panier
+- Requêtes préparées (MySQLi) pour la sécurité
+- CSS personnalisé + Bootstrap 5
+
+---
+
+## Stack technique
+
+| Catégorie | Technologie |
+|---|---|
+| Langage | PHP (natif, sans framework) |
+| Base de données | MySQL (MySQLi) |
+| Frontend | HTML, CSS, JavaScript |
+| UI | Bootstrap 5, Bootstrap Icons |
+| Architecture | Routeur maison, includes PHP |
+
+---
+
+## Structure du projet
+
+```
+Ecomerce/
+├── index.php                 # Point d'entrée — routeur principal
+├── page/                     # Vues (pages)
+│   ├── accueil.php
+│   ├── catalogue.php
+│   ├── dettaille-produit.php
+│   ├── panier.php
+│   ├── commande.php
+│   ├── historiqueCommande.php
+│   ├── validation-commande.php
+│   ├── inscription.php
+│   ├── connection-from.php
+│   ├── user.php
+│   ├── modifier-user.php
+│   ├── contact.php
+│   ├── informations-produits.php
+│   ├── admin-produit.php
+│   ├── admin-command.php
+│   ├── produit-creation.php
+│   ├── modifier-produit.php
+│   └── 404.php
+└── public/
+    ├── config/
+    │   └── config.php        # Connexion MySQL
+    ├── includes/             # Composants réutilisables
+    │   ├── header.php
+    │   ├── footer.php
+    │   ├── panier_add.php
+    │   ├── search_products.php
+    │   ├── delete.php
+    │   └── deconnexion.php
+    └── asset/
+        ├── CSS/style.css
+        ├── js/scrypt.js
+        └── img/
+```
+
+---
+
+## Prérequis
+
+- PHP 8.0 ou supérieur
+- MySQL
+- Serveur local type XAMPP, WAMP ou Laragon
+
+---
+
+## Installation
+
+```bash
+# 1. Cloner ou déposer le projet dans le dossier web de votre serveur local
+#    Ex. : C:/xampp/htdocs/savouinos
+
+# 2. Créer la base de données
+#    Importer le fichier SQL fourni dans phpMyAdmin
+#    Nom de la base : savouinos
+
+# 3. Configurer la connexion
+#    Éditer public/config/config.php avec vos identifiants MySQL
+```
+
+```php
+$DB_HOST = "localhost";
+$DB_USER = "root";
+$DB_PASS = "";
+$DB_NAME = "savouinos";
+$DB_PORT = 3306;
+```
+
+```
+# 4. Accéder au site
+http://localhost/savouinos/
+```
+
+---
+
+## Rôles utilisateurs
+
+| Rôle | Accès |
+|---|---|
+| Visiteur | Accueil, catalogue, fiche produit |
+| Client (connecté) | Panier, commandes, profil |
+| Administrateur (rôle 1) | Gestion produits et commandes |
