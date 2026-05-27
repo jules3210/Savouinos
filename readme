@@ -1,4 +1,7 @@
-# Savouinos — Boutique e-commerce de savons naturels
+# Let's create a downloadable README.md file so the user can easily download it 
+# without any formatting issues in the chat interface.
+
+readme_content = """# Savouinos — Boutique e-commerce de savons naturels
 
 Savouinos est un site e-commerce dédié à la vente de savons artisanaux et biologiques. L'application propose une expérience d'achat complète côté client ainsi qu'un espace d'administration sécurisé, le tout développé en PHP natif (sans framework) et MySQL.
 
@@ -36,6 +39,8 @@ Savouinos est un site e-commerce dédié à la vente de savons artisanaux et bio
 
 ## Structure du Projet
 
+Résultat du codeFile generated successfully.
+
 ```text
 Ecomerce/
 ├── index.php                 # Point d'entrée principal (Routeur)
@@ -72,9 +77,9 @@ Ecomerce/
         ├── CSS/style.css
         ├── js/scrypt.js
         └── img/
-Rôles et AutorisationsRôleDroits d'accèsVisiteurAccueil, catalogue, fiches produits, inscription/connexion.ClientIdem visiteur + Panier, validation de commande, historique et profil.AdministrateurIdem client + Gestion complète des produits et des commandes.Installation et ConfigurationPrérequisPHP 8.0 ou supérieurMySQLUn serveur local (ex : XAMPP, WAMP, Laragon)Étapes d'installationDéployer le projet : Clonez ou déposez le dossier du projet dans le répertoire web de votre serveur local (ex : C:/xampp/htdocs/savouinos).Créer la base de données :Ouvrez phpMyAdmin.Créez une base de données nommée savouinos.Importez le fichier .sql fourni à la racine du projet.Configurer la connexion : Modifiez le fichier public/config/config.php avec vos identifiants de connexion MySQL locaux :PHP   $DB_HOST = "localhost";
-   $DB_USER = "root";
-   $DB_PASS = "";
-   $DB_NAME = "savouinos";
-   $DB_PORT = 3306;
+Rôles et AutorisationsRôleDroits d'accèsVisiteurAccueil, catalogue, fiches produits, inscription/connexion.ClientIdem visiteur + Panier, validation de commande, historique et profil.AdministrateurIdem client + Gestion complète des produits et des commandes.Installation et ConfigurationPrérequisPHP 8.0 ou supérieurMySQLUn serveur local (ex : XAMPP, WAMP, Laragon)Étapes d'installationDéployer le projet : Clonez ou déposez le dossier du projet dans le répertoire web de votre serveur local (ex : C:/xampp/htdocs/savouinos).Créer la base de données :Ouvrez phpMyAdmin.Créez une base de données nommée savouinos.Importez le fichier .sql fourni à la racine du projet.Configurer la connexion : Modifiez le fichier public/config/config.php avec vos identifiants de connexion MySQL locaux :PHP$DB_HOST = "localhost";
+$DB_USER = "root";
+$DB_PASS = "";
+$DB_NAME = "savouinos";
+$DB_PORT = 3306;
 Accéder à l'application : Lancez votre serveur local et rendez-vous sur l'URL suivante :http://localhost/savouinos/
